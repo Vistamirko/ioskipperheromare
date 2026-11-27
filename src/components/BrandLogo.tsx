@@ -8,45 +8,26 @@ interface BrandLogoProps {
 
 export function BrandLogo({
   variant = 'light',
-  showSubtitle = true,
   className = '',
 }: BrandLogoProps) {
   const isLight = variant === 'light'
 
   return (
-    <div className={`inline-flex items-center gap-3 select-none ${className}`}>
+    <div
+      className={`inline-flex items-center transition-all duration-300 select-none ${
+        isLight
+          ? 'bg-white/95 hover:bg-white rounded-2xl px-2.5 py-1 sm:px-3 sm:py-1.5 shadow-[0_4px_16px_rgba(0,0,0,0.18)] border border-white/25 backdrop-blur-sm'
+          : 'bg-transparent'
+      } ${className}`}
+    >
       <img
         src="/images/logo-iobioskipper.svg"
-        alt="IoBioSkipper"
-        aria-hidden="true"
-        width={44}
-        height={42}
-        className="h-9 sm:h-11 w-auto shrink-0 block transition-transform duration-300 group-hover:scale-105"
+        alt="IoBioSkipper - Skipper, Biologia Marina, Guida Sub"
+        width={120}
+        height={76}
+        className="h-9 sm:h-11 w-auto block object-contain transition-transform duration-300 group-hover:scale-105"
       />
-
-      <div className="flex flex-col justify-center leading-none">
-        <div
-          className={`font-cordial text-lg sm:text-2xl font-bold tracking-[0.08em] uppercase flex items-baseline gap-1.5 whitespace-nowrap ${
-            isLight ? 'text-white' : 'text-[#0c133a]'
-          }`}
-        >
-          <span>IO</span>
-          <span>
-            <span className="text-[#62b4e4]">BIO</span>
-            <span>SKIPPER</span>
-          </span>
-        </div>
-
-        {showSubtitle && (
-          <span
-            className={`mt-1 text-[8.5px] sm:text-[9.5px] font-medium uppercase tracking-[0.16em] whitespace-nowrap ${
-              isLight ? 'text-[#62b4e4]' : 'text-[#1a265d]'
-            }`}
-          >
-            Skipper · Biologia Marina · Guida Sub
-          </span>
-        )}
-      </div>
     </div>
   )
 }
+
