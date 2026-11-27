@@ -65,7 +65,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/10">
           {/* Brand (5 col) */}
           <div className="md:col-span-5 space-y-3">
-            <BrandLogo variant="light" />
+            <BrandLogo variant="light" imgClassName="h-16 sm:h-20 lg:h-24" />
             <p className="text-xs sm:text-sm text-blue-100/75 max-w-sm leading-relaxed">
               Ufficiale di Navigazione del Diporto di 2ª Classe, Guida Subacquea PSS, appassionato
               di biologia marina e autore di <em>«Io Respiro Mare»</em>. Conduzione per Charter,
