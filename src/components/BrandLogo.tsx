@@ -2,7 +2,6 @@ import React from 'react'
 
 interface BrandLogoProps {
   variant?: 'dark' | 'light'
-  showSubtitle?: boolean
   className?: string
 }
 
@@ -11,23 +10,21 @@ export function BrandLogo({
   className = '',
 }: BrandLogoProps) {
   const isLight = variant === 'light'
+  const logoSrc = isLight
+    ? '/images/logo-iobioskipper.svg'
+    : '/images/logo-iobioskipper-original.svg'
 
   return (
     <div
-      className={`inline-flex items-center transition-all duration-300 select-none ${
-        isLight
-          ? 'bg-white/95 hover:bg-white rounded-2xl px-2.5 py-1 sm:px-3 sm:py-1.5 shadow-[0_4px_16px_rgba(0,0,0,0.18)] border border-white/25 backdrop-blur-sm'
-          : 'bg-transparent'
-      } ${className}`}
+      className={`inline-flex items-center transition-all duration-300 select-none bg-transparent ${className}`}
     >
       <img
-        src="/images/logo-iobioskipper.svg"
+        src={logoSrc}
         alt="IoBioSkipper - Skipper, Biologia Marina, Guida Sub"
         width={120}
         height={76}
-        className="h-9 sm:h-11 w-auto block object-contain transition-transform duration-300 group-hover:scale-105"
+        className="h-10 sm:h-12 w-auto block object-contain transition-transform duration-300 group-hover:scale-105 drop-shadow-[0_2px_8px_rgba(0,0,0,0.3)]"
       />
     </div>
   )
 }
-
