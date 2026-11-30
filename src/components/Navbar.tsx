@@ -46,6 +46,8 @@ export function Navbar() {
                 <a
                   key={item.href}
                   href={item.href}
+                  target={item.href.endsWith('.pdf') ? '_blank' : undefined}
+                  rel={item.href.endsWith('.pdf') ? 'noopener noreferrer' : undefined}
                   className="rounded-full px-4 py-2 font-cordial text-sm font-bold uppercase tracking-[0.14em] text-white/90 hover:text-[#62b4e4] hover:bg-white/5 transition-all duration-300"
                 >
                   {item.label}
@@ -94,6 +96,8 @@ export function Navbar() {
               <a
                 key={item.href}
                 href={item.href}
+                target={item.href.endsWith('.pdf') ? '_blank' : undefined}
+                rel={item.href.endsWith('.pdf') ? 'noopener noreferrer' : undefined}
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex items-center justify-between rounded-2xl px-4 py-3 font-cordial text-xl font-bold uppercase tracking-[0.1em] text-white hover:bg-white/5 hover:text-[#62b4e4] transition-colors"
               >

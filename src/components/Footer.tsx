@@ -82,7 +82,12 @@ export function Footer() {
             <ul className="space-y-2 text-xs sm:text-sm text-blue-100/80">
               {siteConfig.navigation.map((item) => (
                 <li key={item.href}>
-                  <a href={item.href} className="hover:text-[#62b4e4] transition-colors">
+                  <a
+                    href={item.href}
+                    target={item.href.endsWith('.pdf') ? '_blank' : undefined}
+                    rel={item.href.endsWith('.pdf') ? 'noopener noreferrer' : undefined}
+                    className="hover:text-[#62b4e4] transition-colors"
+                  >
                     {item.label}
                   </a>
                 </li>

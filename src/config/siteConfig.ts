@@ -104,6 +104,7 @@ export const siteConfig = {
     { label: 'A Bordo con Me', href: '#sopra-sotto', depth: '02' },
     { label: 'Il Kit Esplorativo', href: '#strumenti', depth: '03' },
     { label: 'Ospiti & Charter', href: '#itinerari', depth: '04' },
+    { label: 'Curriculum Vitae', href: '/cv-mirko-vista.pdf', depth: '05' },
   ],
 
   hero: {
@@ -283,6 +284,7 @@ export const siteConfig = {
     ],
     portraitPrimary: '/images/archivio/mirko-al-timone.webp',
     portraitSecondary: '/images/archivio/mirko-libro-in-barca.webp',
+    cvPdfUrl: '/cv-mirko-vista.pdf',
     book: {
       badge: 'IL MIO LIBRO A BORDO',
       title: 'Io Respiro Mare',
